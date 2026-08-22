@@ -14356,3 +14356,127 @@ func (WrapAttribute) IsTextareaAttribute() {}
 func Wrap(value string) WrapAttribute {
 	return WrapAttribute{Value: gohtml.AttributeValue{Name: "wrap", Value: value}}
 }
+
+// WritingSuggestionsAttribute is the typed "writingsuggestions" HTML attribute.
+type WritingSuggestionsAttribute struct{ Value gohtml.AttributeValue }
+
+func (a WritingSuggestionsAttribute) HTMLAttribute() gohtml.AttributeValue { return a.Value }
+
+func (WritingSuggestionsAttribute) IsAAttribute()               {}
+func (WritingSuggestionsAttribute) IsAbbrAttribute()            {}
+func (WritingSuggestionsAttribute) IsAddressAttribute()         {}
+func (WritingSuggestionsAttribute) IsAreaAttribute()            {}
+func (WritingSuggestionsAttribute) IsArticleAttribute()         {}
+func (WritingSuggestionsAttribute) IsAsideAttribute()           {}
+func (WritingSuggestionsAttribute) IsAudioAttribute()           {}
+func (WritingSuggestionsAttribute) IsBAttribute()               {}
+func (WritingSuggestionsAttribute) IsBaseAttribute()            {}
+func (WritingSuggestionsAttribute) IsBdiAttribute()             {}
+func (WritingSuggestionsAttribute) IsBdoAttribute()             {}
+func (WritingSuggestionsAttribute) IsBlockquoteAttribute()      {}
+func (WritingSuggestionsAttribute) IsBodyAttribute()            {}
+func (WritingSuggestionsAttribute) IsBrAttribute()              {}
+func (WritingSuggestionsAttribute) IsButtonAttribute()          {}
+func (WritingSuggestionsAttribute) IsCanvasAttribute()          {}
+func (WritingSuggestionsAttribute) IsCaptionAttribute()         {}
+func (WritingSuggestionsAttribute) IsCiteAttribute()            {}
+func (WritingSuggestionsAttribute) IsCodeAttribute()            {}
+func (WritingSuggestionsAttribute) IsColAttribute()             {}
+func (WritingSuggestionsAttribute) IsColgroupAttribute()        {}
+func (WritingSuggestionsAttribute) IsDataAttribute()            {}
+func (WritingSuggestionsAttribute) IsDatalistAttribute()        {}
+func (WritingSuggestionsAttribute) IsDdAttribute()              {}
+func (WritingSuggestionsAttribute) IsDelAttribute()             {}
+func (WritingSuggestionsAttribute) IsDetailsAttribute()         {}
+func (WritingSuggestionsAttribute) IsDfnAttribute()             {}
+func (WritingSuggestionsAttribute) IsDialogAttribute()          {}
+func (WritingSuggestionsAttribute) IsDivAttribute()             {}
+func (WritingSuggestionsAttribute) IsDlAttribute()              {}
+func (WritingSuggestionsAttribute) IsDtAttribute()              {}
+func (WritingSuggestionsAttribute) IsEmAttribute()              {}
+func (WritingSuggestionsAttribute) IsEmbedAttribute()           {}
+func (WritingSuggestionsAttribute) IsFieldsetAttribute()        {}
+func (WritingSuggestionsAttribute) IsFigcaptionAttribute()      {}
+func (WritingSuggestionsAttribute) IsFigureAttribute()          {}
+func (WritingSuggestionsAttribute) IsFooterAttribute()          {}
+func (WritingSuggestionsAttribute) IsFormAttribute()            {}
+func (WritingSuggestionsAttribute) IsH1Attribute()              {}
+func (WritingSuggestionsAttribute) IsH2Attribute()              {}
+func (WritingSuggestionsAttribute) IsH3Attribute()              {}
+func (WritingSuggestionsAttribute) IsH4Attribute()              {}
+func (WritingSuggestionsAttribute) IsH5Attribute()              {}
+func (WritingSuggestionsAttribute) IsH6Attribute()              {}
+func (WritingSuggestionsAttribute) IsHeadAttribute()            {}
+func (WritingSuggestionsAttribute) IsHeaderAttribute()          {}
+func (WritingSuggestionsAttribute) IsHgroupAttribute()          {}
+func (WritingSuggestionsAttribute) IsHrAttribute()              {}
+func (WritingSuggestionsAttribute) IsHTMLAttribute()            {}
+func (WritingSuggestionsAttribute) IsIAttribute()               {}
+func (WritingSuggestionsAttribute) IsIframeAttribute()          {}
+func (WritingSuggestionsAttribute) IsImgAttribute()             {}
+func (WritingSuggestionsAttribute) IsInputAttribute()           {}
+func (WritingSuggestionsAttribute) IsInsAttribute()             {}
+func (WritingSuggestionsAttribute) IsKbdAttribute()             {}
+func (WritingSuggestionsAttribute) IsLabelAttribute()           {}
+func (WritingSuggestionsAttribute) IsLegendAttribute()          {}
+func (WritingSuggestionsAttribute) IsLiAttribute()              {}
+func (WritingSuggestionsAttribute) IsLinkAttribute()            {}
+func (WritingSuggestionsAttribute) IsMainAttribute()            {}
+func (WritingSuggestionsAttribute) IsMapAttribute()             {}
+func (WritingSuggestionsAttribute) IsMarkAttribute()            {}
+func (WritingSuggestionsAttribute) IsMenuAttribute()            {}
+func (WritingSuggestionsAttribute) IsMetaAttribute()            {}
+func (WritingSuggestionsAttribute) IsMeterAttribute()           {}
+func (WritingSuggestionsAttribute) IsNavAttribute()             {}
+func (WritingSuggestionsAttribute) IsNoscriptAttribute()        {}
+func (WritingSuggestionsAttribute) IsObjectAttribute()          {}
+func (WritingSuggestionsAttribute) IsOlAttribute()              {}
+func (WritingSuggestionsAttribute) IsOptgroupAttribute()        {}
+func (WritingSuggestionsAttribute) IsOptionAttribute()          {}
+func (WritingSuggestionsAttribute) IsOutputAttribute()          {}
+func (WritingSuggestionsAttribute) IsPAttribute()               {}
+func (WritingSuggestionsAttribute) IsPictureAttribute()         {}
+func (WritingSuggestionsAttribute) IsPreAttribute()             {}
+func (WritingSuggestionsAttribute) IsProgressAttribute()        {}
+func (WritingSuggestionsAttribute) IsQAttribute()               {}
+func (WritingSuggestionsAttribute) IsRpAttribute()              {}
+func (WritingSuggestionsAttribute) IsRtAttribute()              {}
+func (WritingSuggestionsAttribute) IsRubyAttribute()            {}
+func (WritingSuggestionsAttribute) IsSAttribute()               {}
+func (WritingSuggestionsAttribute) IsSampAttribute()            {}
+func (WritingSuggestionsAttribute) IsScriptAttribute()          {}
+func (WritingSuggestionsAttribute) IsSearchAttribute()          {}
+func (WritingSuggestionsAttribute) IsSectionAttribute()         {}
+func (WritingSuggestionsAttribute) IsSelectAttribute()          {}
+func (WritingSuggestionsAttribute) IsSelectedcontentAttribute() {}
+func (WritingSuggestionsAttribute) IsSlotAttribute()            {}
+func (WritingSuggestionsAttribute) IsSmallAttribute()           {}
+func (WritingSuggestionsAttribute) IsSourceAttribute()          {}
+func (WritingSuggestionsAttribute) IsSpanAttribute()            {}
+func (WritingSuggestionsAttribute) IsStrongAttribute()          {}
+func (WritingSuggestionsAttribute) IsStyleAttribute()           {}
+func (WritingSuggestionsAttribute) IsSubAttribute()             {}
+func (WritingSuggestionsAttribute) IsSummaryAttribute()         {}
+func (WritingSuggestionsAttribute) IsSupAttribute()             {}
+func (WritingSuggestionsAttribute) IsTableAttribute()           {}
+func (WritingSuggestionsAttribute) IsTbodyAttribute()           {}
+func (WritingSuggestionsAttribute) IsTdAttribute()              {}
+func (WritingSuggestionsAttribute) IsTemplateAttribute()        {}
+func (WritingSuggestionsAttribute) IsTextareaAttribute()        {}
+func (WritingSuggestionsAttribute) IsTfootAttribute()           {}
+func (WritingSuggestionsAttribute) IsThAttribute()              {}
+func (WritingSuggestionsAttribute) IsTheadAttribute()           {}
+func (WritingSuggestionsAttribute) IsTimeAttribute()            {}
+func (WritingSuggestionsAttribute) IsTitleAttribute()           {}
+func (WritingSuggestionsAttribute) IsTrAttribute()              {}
+func (WritingSuggestionsAttribute) IsTrackAttribute()           {}
+func (WritingSuggestionsAttribute) IsUAttribute()               {}
+func (WritingSuggestionsAttribute) IsUlAttribute()              {}
+func (WritingSuggestionsAttribute) IsVarAttribute()             {}
+func (WritingSuggestionsAttribute) IsVideoAttribute()           {}
+func (WritingSuggestionsAttribute) IsWbrAttribute()             {}
+
+// WritingSuggestions creates the "writingsuggestions" attribute.
+func WritingSuggestions(value string) WritingSuggestionsAttribute {
+	return WritingSuggestionsAttribute{Value: gohtml.AttributeValue{Name: "writingsuggestions", Value: value}}
+}
