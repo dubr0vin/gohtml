@@ -1502,10 +1502,6 @@
       "elements": [
         "textarea"
       ]
-    },
-    {
-      "name": "writingsuggestions",
-      "global": true
     }
   ]
 }
