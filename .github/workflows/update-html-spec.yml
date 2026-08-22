@@ -1,0 +1,48 @@
+name: Update HTML specification
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 1 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+      - name: Update snapshot and generated API
+        run: |
+          go run ./internal/cmd/updatespec
+          go generate ./...
+          go test ./...
+          go vet ./...
+      - name: Open update pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "The HTML specification snapshot is current."
+            exit 0
+          fi
+
+          branch=automation/update-html-spec
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git checkout -B "$branch"
+          git add internal/spec/spec.json tags_gen.go attributes/attributes_gen.go
+          git commit -m "Update HTML specification snapshot"
+          git push --force-with-lease origin "$branch"
+
+          if gh pr view "$branch" >/dev/null 2>&1; then
+            gh pr edit "$branch" --title "Update HTML specification snapshot" --body "Automated monthly refresh from the WHATWG HTML Living Standard. Review removed APIs before merging."
+          else
+            gh pr create --base "${GITHUB_REF_NAME}" --head "$branch" --title "Update HTML specification snapshot" --body "Automated monthly refresh from the WHATWG HTML Living Standard. Review removed APIs before merging."
+          fi

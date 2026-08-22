@@ -1,0 +1,1511 @@
+{
+  "source": "https://html.spec.whatwg.org/multipage/indices.html",
+  "last_updated": "21 August 2026",
+  "elements": [
+    "a",
+    "abbr",
+    "address",
+    "area",
+    "article",
+    "aside",
+    "audio",
+    "b",
+    "base",
+    "bdi",
+    "bdo",
+    "blockquote",
+    "body",
+    "br",
+    "button",
+    "canvas",
+    "caption",
+    "cite",
+    "code",
+    "col",
+    "colgroup",
+    "data",
+    "datalist",
+    "dd",
+    "del",
+    "details",
+    "dfn",
+    "dialog",
+    "div",
+    "dl",
+    "dt",
+    "em",
+    "embed",
+    "fieldset",
+    "figcaption",
+    "figure",
+    "footer",
+    "form",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "h6",
+    "head",
+    "header",
+    "hgroup",
+    "hr",
+    "html",
+    "i",
+    "iframe",
+    "img",
+    "input",
+    "ins",
+    "kbd",
+    "label",
+    "legend",
+    "li",
+    "link",
+    "main",
+    "map",
+    "mark",
+    "menu",
+    "meta",
+    "meter",
+    "nav",
+    "noscript",
+    "object",
+    "ol",
+    "optgroup",
+    "option",
+    "output",
+    "p",
+    "picture",
+    "pre",
+    "progress",
+    "q",
+    "rp",
+    "rt",
+    "ruby",
+    "s",
+    "samp",
+    "script",
+    "search",
+    "section",
+    "select",
+    "selectedcontent",
+    "slot",
+    "small",
+    "source",
+    "span",
+    "strong",
+    "style",
+    "sub",
+    "summary",
+    "sup",
+    "table",
+    "tbody",
+    "td",
+    "template",
+    "textarea",
+    "tfoot",
+    "th",
+    "thead",
+    "time",
+    "title",
+    "tr",
+    "track",
+    "u",
+    "ul",
+    "var",
+    "video",
+    "wbr"
+  ],
+  "void_elements": [
+    "area",
+    "base",
+    "br",
+    "col",
+    "embed",
+    "hr",
+    "img",
+    "input",
+    "link",
+    "meta",
+    "source",
+    "track",
+    "wbr"
+  ],
+  "attributes": [
+    {
+      "name": "abbr",
+      "elements": [
+        "th"
+      ]
+    },
+    {
+      "name": "accept",
+      "elements": [
+        "input"
+      ]
+    },
+    {
+      "name": "accept-charset",
+      "elements": [
+        "form"
+      ]
+    },
+    {
+      "name": "accesskey",
+      "global": true
+    },
+    {
+      "name": "action",
+      "elements": [
+        "form"
+      ]
+    },
+    {
+      "name": "allow",
+      "elements": [
+        "iframe"
+      ]
+    },
+    {
+      "name": "allowfullscreen",
+      "boolean": true,
+      "elements": [
+        "iframe"
+      ]
+    },
+    {
+      "name": "alpha",
+      "boolean": true,
+      "elements": [
+        "input"
+      ]
+    },
+    {
+      "name": "alt",
+      "elements": [
+        "area",
+        "img",
+        "input"
+      ]
+    },
+    {
+      "name": "as",
+      "elements": [
+        "link"
+      ]
+    },
+    {
+      "name": "async",
+      "boolean": true,
+      "elements": [
+        "script"
+      ]
+    },
+    {
+      "name": "autocapitalize",
+      "global": true
+    },
+    {
+      "name": "autocomplete",
+      "elements": [
+        "form",
+        "input",
+        "select",
+        "textarea"
+      ]
+    },
+    {
+      "name": "autocorrect",
+      "global": true
+    },
+    {
+      "name": "autofocus",
+      "boolean": true,
+      "global": true
+    },
+    {
+      "name": "autoplay",
+      "boolean": true,
+      "elements": [
+        "audio",
+        "video"
+      ]
+    },
+    {
+      "name": "blocking",
+      "elements": [
+        "link",
+        "script",
+        "style"
+      ]
+    },
+    {
+      "name": "charset",
+      "elements": [
+        "meta"
+      ]
+    },
+    {
+      "name": "checked",
+      "boolean": true,
+      "elements": [
+        "input"
+      ]
+    },
+    {
+      "name": "cite",
+      "elements": [
+        "blockquote",
+        "del",
+        "ins",
+        "q"
+      ]
+    },
+    {
+      "name": "class",
+      "global": true
+    },
+    {
+      "name": "closedby",
+      "elements": [
+        "dialog"
+      ]
+    },
+    {
+      "name": "color",
+      "elements": [
+        "link"
+      ]
+    },
+    {
+      "name": "colorspace",
+      "elements": [
+        "input"
+      ]
+    },
+    {
+      "name": "cols",
+      "elements": [
+        "textarea"
+      ]
+    },
+    {
+      "name": "colspan",
+      "elements": [
+        "td",
+        "th"
+      ]
+    },
+    {
+      "name": "command",
+      "elements": [
+        "button"
+      ]
+    },
+    {
+      "name": "commandfor",
+      "elements": [
+        "button"
+      ]
+    },
+    {
+      "name": "content",
+      "elements": [
+        "meta"
+      ]
+    },
+    {
+      "name": "contenteditable",
+      "global": true
+    },
+    {
+      "name": "controls",
+      "boolean": true,
+      "elements": [
+        "audio",
+        "img",
+        "video"
+      ]
+    },
+    {
+      "name": "coords",
+      "elements": [
+        "area"
+      ]
+    },
+    {
+      "name": "crossorigin",
+      "elements": [
+        "audio",
+        "img",
+        "link",
+        "script",
+        "video"
+      ]
+    },
+    {
+      "name": "data",
+      "elements": [
+        "object"
+      ]
+    },
+    {
+      "name": "datetime",
+      "elements": [
+        "del",
+        "ins",
+        "time"
+      ]
+    },
+    {
+      "name": "decoding",
+      "elements": [
+        "img"
+      ]
+    },
+    {
+      "name": "default",
+      "boolean": true,
+      "elements": [
+        "track"
+      ]
+    },
+    {
+      "name": "defer",
+      "boolean": true,
+      "elements": [
+        "script"
+      ]
+    },
+    {
+      "name": "dir",
+      "global": true,
+      "elements": [
+        "bdo"
+      ]
+    },
+    {
+      "name": "dirname",
+      "elements": [
+        "input",
+        "textarea"
+      ]
+    },
+    {
+      "name": "disabled",
+      "boolean": true,
+      "elements": [
+        "button",
+        "fieldset",
+        "input",
+        "link",
+        "optgroup",
+        "option",
+        "select",
+        "textarea"
+      ]
+    },
+    {
+      "name": "download",
+      "elements": [
+        "a",
+        "area"
+      ]
+    },
+    {
+      "name": "draggable",
+      "global": true
+    },
+    {
+      "name": "enctype",
+      "elements": [
+        "form"
+      ]
+    },
+    {
+      "name": "enterkeyhint",
+      "global": true
+    },
+    {
+      "name": "fetchpriority",
+      "elements": [
+        "img",
+        "link",
+        "script"
+      ]
+    },
+    {
+      "name": "for",
+      "elements": [
+        "label",
+        "output",
+        "template"
+      ]
+    },
+    {
+      "name": "form",
+      "elements": [
+        "button",
+        "fieldset",
+        "input",
+        "object",
+        "output",
+        "select",
+        "textarea"
+      ]
+    },
+    {
+      "name": "formaction",
+      "elements": [
+        "button",
+        "input"
+      ]
+    },
+    {
+      "name": "formenctype",
+      "elements": [
+        "button",
+        "input"
+      ]
+    },
+    {
+      "name": "formmethod",
+      "elements": [
+        "button",
+        "input"
+      ]
+    },
+    {
+      "name": "formnovalidate",
+      "boolean": true,
+      "elements": [
+        "button",
+        "input"
+      ]
+    },
+    {
+      "name": "formtarget",
+      "elements": [
+        "button",
+        "input"
+      ]
+    },
+    {
+      "name": "headers",
+      "elements": [
+        "td",
+        "th"
+      ]
+    },
+    {
+      "name": "headingoffset",
+      "global": true
+    },
+    {
+      "name": "headingreset",
+      "boolean": true,
+      "global": true
+    },
+    {
+      "name": "height",
+      "elements": [
+        "canvas",
+        "embed",
+        "iframe",
+        "img",
+        "input",
+        "object",
+        "picture",
+        "source",
+        "video"
+      ]
+    },
+    {
+      "name": "hidden",
+      "global": true
+    },
+    {
+      "name": "high",
+      "elements": [
+        "meter"
+      ]
+    },
+    {
+      "name": "href",
+      "elements": [
+        "a",
+        "area",
+        "base",
+        "link"
+      ]
+    },
+    {
+      "name": "hreflang",
+      "elements": [
+        "a",
+        "link"
+      ]
+    },
+    {
+      "name": "http-equiv",
+      "elements": [
+        "meta"
+      ]
+    },
+    {
+      "name": "id",
+      "global": true
+    },
+    {
+      "name": "imagesizes",
+      "elements": [
+        "link"
+      ]
+    },
+    {
+      "name": "imagesrcset",
+      "elements": [
+        "link"
+      ]
+    },
+    {
+      "name": "inert",
+      "boolean": true,
+      "global": true
+    },
+    {
+      "name": "inputmode",
+      "global": true
+    },
+    {
+      "name": "integrity",
+      "elements": [
+        "link",
+        "script"
+      ]
+    },
+    {
+      "name": "is",
+      "global": true
+    },
+    {
+      "name": "ismap",
+      "boolean": true,
+      "elements": [
+        "img"
+      ]
+    },
+    {
+      "name": "itemid",
+      "global": true
+    },
+    {
+      "name": "itemprop",
+      "global": true
+    },
+    {
+      "name": "itemref",
+      "global": true
+    },
+    {
+      "name": "itemscope",
+      "boolean": true,
+      "global": true
+    },
+    {
+      "name": "itemtype",
+      "global": true
+    },
+    {
+      "name": "kind",
+      "elements": [
+        "track"
+      ]
+    },
+    {
+      "name": "label",
+      "elements": [
+        "optgroup",
+        "option",
+        "track"
+      ]
+    },
+    {
+      "name": "lang",
+      "global": true
+    },
+    {
+      "name": "list",
+      "elements": [
+        "input"
+      ]
+    },
+    {
+      "name": "loading",
+      "elements": [
+        "audio",
+        "iframe",
+        "img",
+        "video"
+      ]
+    },
+    {
+      "name": "loop",
+      "boolean": true,
+      "elements": [
+        "audio",
+        "video"
+      ]
+    },
+    {
+      "name": "low",
+      "elements": [
+        "meter"
+      ]
+    },
+    {
+      "name": "max",
+      "elements": [
+        "input",
+        "meter",
+        "progress"
+      ]
+    },
+    {
+      "name": "maxlength",
+      "elements": [
+        "input",
+        "textarea"
+      ]
+    },
+    {
+      "name": "media",
+      "elements": [
+        "link",
+        "meta",
+        "source",
+        "style"
+      ]
+    },
+    {
+      "name": "method",
+      "elements": [
+        "form"
+      ]
+    },
+    {
+      "name": "min",
+      "elements": [
+        "input",
+        "meter"
+      ]
+    },
+    {
+      "name": "minlength",
+      "elements": [
+        "input",
+        "textarea"
+      ]
+    },
+    {
+      "name": "multiple",
+      "boolean": true,
+      "elements": [
+        "input",
+        "select"
+      ]
+    },
+    {
+      "name": "muted",
+      "boolean": true,
+      "elements": [
+        "audio",
+        "video"
+      ]
+    },
+    {
+      "name": "name",
+      "elements": [
+        "button",
+        "details",
+        "fieldset",
+        "form",
+        "iframe",
+        "input",
+        "map",
+        "meta",
+        "object",
+        "output",
+        "select",
+        "slot",
+        "textarea"
+      ]
+    },
+    {
+      "name": "nomodule",
+      "boolean": true,
+      "elements": [
+        "script"
+      ]
+    },
+    {
+      "name": "nonce",
+      "global": true
+    },
+    {
+      "name": "novalidate",
+      "boolean": true,
+      "elements": [
+        "form"
+      ]
+    },
+    {
+      "name": "onafterprint",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onauxclick",
+      "global": true
+    },
+    {
+      "name": "onbeforeinput",
+      "global": true
+    },
+    {
+      "name": "onbeforematch",
+      "global": true
+    },
+    {
+      "name": "onbeforeprint",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onbeforetoggle",
+      "global": true
+    },
+    {
+      "name": "onbeforeunload",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onblur",
+      "global": true
+    },
+    {
+      "name": "oncancel",
+      "global": true
+    },
+    {
+      "name": "oncanplay",
+      "global": true
+    },
+    {
+      "name": "oncanplaythrough",
+      "global": true
+    },
+    {
+      "name": "onchange",
+      "global": true
+    },
+    {
+      "name": "onclick",
+      "global": true
+    },
+    {
+      "name": "onclose",
+      "global": true
+    },
+    {
+      "name": "oncommand",
+      "global": true
+    },
+    {
+      "name": "oncontextlost",
+      "global": true
+    },
+    {
+      "name": "oncontextmenu",
+      "global": true
+    },
+    {
+      "name": "oncontextrestored",
+      "global": true
+    },
+    {
+      "name": "oncopy",
+      "global": true
+    },
+    {
+      "name": "oncuechange",
+      "global": true
+    },
+    {
+      "name": "oncut",
+      "global": true
+    },
+    {
+      "name": "ondblclick",
+      "global": true
+    },
+    {
+      "name": "ondrag",
+      "global": true
+    },
+    {
+      "name": "ondragend",
+      "global": true
+    },
+    {
+      "name": "ondragenter",
+      "global": true
+    },
+    {
+      "name": "ondragleave",
+      "global": true
+    },
+    {
+      "name": "ondragover",
+      "global": true
+    },
+    {
+      "name": "ondragstart",
+      "global": true
+    },
+    {
+      "name": "ondrop",
+      "global": true
+    },
+    {
+      "name": "ondurationchange",
+      "global": true
+    },
+    {
+      "name": "onemptied",
+      "global": true
+    },
+    {
+      "name": "onended",
+      "global": true
+    },
+    {
+      "name": "onerror",
+      "global": true
+    },
+    {
+      "name": "onfocus",
+      "global": true
+    },
+    {
+      "name": "onformdata",
+      "global": true
+    },
+    {
+      "name": "onhashchange",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "oninput",
+      "global": true
+    },
+    {
+      "name": "oninvalid",
+      "global": true
+    },
+    {
+      "name": "onkeydown",
+      "global": true
+    },
+    {
+      "name": "onkeypress",
+      "global": true
+    },
+    {
+      "name": "onkeyup",
+      "global": true
+    },
+    {
+      "name": "onlanguagechange",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onload",
+      "global": true
+    },
+    {
+      "name": "onloadeddata",
+      "global": true
+    },
+    {
+      "name": "onloadedmetadata",
+      "global": true
+    },
+    {
+      "name": "onloadstart",
+      "global": true
+    },
+    {
+      "name": "onmessage",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onmessageerror",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onmousedown",
+      "global": true
+    },
+    {
+      "name": "onmouseenter",
+      "global": true
+    },
+    {
+      "name": "onmouseleave",
+      "global": true
+    },
+    {
+      "name": "onmousemove",
+      "global": true
+    },
+    {
+      "name": "onmouseout",
+      "global": true
+    },
+    {
+      "name": "onmouseover",
+      "global": true
+    },
+    {
+      "name": "onmouseup",
+      "global": true
+    },
+    {
+      "name": "onoffline",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "ononline",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onpagehide",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onpagereveal",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onpageshow",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onpageswap",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onpaste",
+      "global": true
+    },
+    {
+      "name": "onpause",
+      "global": true
+    },
+    {
+      "name": "onplay",
+      "global": true
+    },
+    {
+      "name": "onplaying",
+      "global": true
+    },
+    {
+      "name": "onpopstate",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onprogress",
+      "global": true
+    },
+    {
+      "name": "onratechange",
+      "global": true
+    },
+    {
+      "name": "onrejectionhandled",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onreset",
+      "global": true
+    },
+    {
+      "name": "onresize",
+      "global": true
+    },
+    {
+      "name": "onscroll",
+      "global": true
+    },
+    {
+      "name": "onscrollend",
+      "global": true
+    },
+    {
+      "name": "onsecuritypolicyviolation",
+      "global": true
+    },
+    {
+      "name": "onseeked",
+      "global": true
+    },
+    {
+      "name": "onseeking",
+      "global": true
+    },
+    {
+      "name": "onselect",
+      "global": true
+    },
+    {
+      "name": "onslotchange",
+      "global": true
+    },
+    {
+      "name": "onstalled",
+      "global": true
+    },
+    {
+      "name": "onstorage",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onsubmit",
+      "global": true
+    },
+    {
+      "name": "onsuspend",
+      "global": true
+    },
+    {
+      "name": "ontimeupdate",
+      "global": true
+    },
+    {
+      "name": "ontoggle",
+      "global": true
+    },
+    {
+      "name": "onunhandledrejection",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onunload",
+      "elements": [
+        "body"
+      ]
+    },
+    {
+      "name": "onvolumechange",
+      "global": true
+    },
+    {
+      "name": "onwaiting",
+      "global": true
+    },
+    {
+      "name": "onwheel",
+      "global": true
+    },
+    {
+      "name": "open",
+      "boolean": true,
+      "elements": [
+        "details",
+        "dialog"
+      ]
+    },
+    {
+      "name": "optimum",
+      "elements": [
+        "meter"
+      ]
+    },
+    {
+      "name": "pattern",
+      "elements": [
+        "input"
+      ]
+    },
+    {
+      "name": "ping",
+      "elements": [
+        "a",
+        "area"
+      ]
+    },
+    {
+      "name": "placeholder",
+      "elements": [
+        "input",
+        "textarea"
+      ]
+    },
+    {
+      "name": "playsinline",
+      "boolean": true,
+      "elements": [
+        "video"
+      ]
+    },
+    {
+      "name": "popover",
+      "global": true
+    },
+    {
+      "name": "popovertarget",
+      "elements": [
+        "button",
+        "input"
+      ]
+    },
+    {
+      "name": "popovertargetaction",
+      "elements": [
+        "button",
+        "input"
+      ]
+    },
+    {
+      "name": "poster",
+      "elements": [
+        "video"
+      ]
+    },
+    {
+      "name": "preload",
+      "elements": [
+        "audio",
+        "video"
+      ]
+    },
+    {
+      "name": "readonly",
+      "boolean": true,
+      "elements": [
+        "input",
+        "textarea"
+      ]
+    },
+    {
+      "name": "referrerpolicy",
+      "elements": [
+        "a",
+        "area",
+        "iframe",
+        "img",
+        "link",
+        "script"
+      ]
+    },
+    {
+      "name": "rel",
+      "elements": [
+        "a",
+        "area",
+        "link"
+      ]
+    },
+    {
+      "name": "required",
+      "boolean": true,
+      "elements": [
+        "input",
+        "select",
+        "textarea"
+      ]
+    },
+    {
+      "name": "reversed",
+      "boolean": true,
+      "elements": [
+        "ol"
+      ]
+    },
+    {
+      "name": "rows",
+      "elements": [
+        "textarea"
+      ]
+    },
+    {
+      "name": "rowspan",
+      "elements": [
+        "td",
+        "th"
+      ]
+    },
+    {
+      "name": "sandbox",
+      "elements": [
+        "iframe"
+      ]
+    },
+    {
+      "name": "scope",
+      "elements": [
+        "th"
+      ]
+    },
+    {
+      "name": "selected",
+      "boolean": true,
+      "elements": [
+        "option"
+      ]
+    },
+    {
+      "name": "shadowrootclonable",
+      "boolean": true,
+      "elements": [
+        "template"
+      ]
+    },
+    {
+      "name": "shadowrootcustomelementregistry",
+      "boolean": true,
+      "elements": [
+        "template"
+      ]
+    },
+    {
+      "name": "shadowrootdelegatesfocus",
+      "boolean": true,
+      "elements": [
+        "template"
+      ]
+    },
+    {
+      "name": "shadowrootmode",
+      "elements": [
+        "template"
+      ]
+    },
+    {
+      "name": "shadowrootserializable",
+      "boolean": true,
+      "elements": [
+        "template"
+      ]
+    },
+    {
+      "name": "shadowrootslotassignment",
+      "elements": [
+        "template"
+      ]
+    },
+    {
+      "name": "shape",
+      "elements": [
+        "area"
+      ]
+    },
+    {
+      "name": "size",
+      "elements": [
+        "input",
+        "select"
+      ]
+    },
+    {
+      "name": "sizes",
+      "elements": [
+        "img",
+        "link",
+        "source"
+      ]
+    },
+    {
+      "name": "slot",
+      "global": true
+    },
+    {
+      "name": "span",
+      "elements": [
+        "col",
+        "colgroup"
+      ]
+    },
+    {
+      "name": "spellcheck",
+      "global": true
+    },
+    {
+      "name": "src",
+      "elements": [
+        "audio",
+        "embed",
+        "iframe",
+        "img",
+        "input",
+        "script",
+        "source",
+        "track",
+        "video"
+      ]
+    },
+    {
+      "name": "srcdoc",
+      "elements": [
+        "iframe"
+      ]
+    },
+    {
+      "name": "srclang",
+      "elements": [
+        "track"
+      ]
+    },
+    {
+      "name": "srcset",
+      "elements": [
+        "img",
+        "source"
+      ]
+    },
+    {
+      "name": "start",
+      "elements": [
+        "ol"
+      ]
+    },
+    {
+      "name": "step",
+      "elements": [
+        "input"
+      ]
+    },
+    {
+      "name": "style",
+      "global": true
+    },
+    {
+      "name": "tabindex",
+      "global": true
+    },
+    {
+      "name": "target",
+      "elements": [
+        "a",
+        "area",
+        "base",
+        "form"
+      ]
+    },
+    {
+      "name": "title",
+      "global": true,
+      "elements": [
+        "abbr",
+        "dfn",
+        "input",
+        "link",
+        "style"
+      ]
+    },
+    {
+      "name": "translate",
+      "global": true
+    },
+    {
+      "name": "type",
+      "elements": [
+        "a",
+        "button",
+        "embed",
+        "input",
+        "link",
+        "object",
+        "ol",
+        "script",
+        "source"
+      ]
+    },
+    {
+      "name": "usemap",
+      "elements": [
+        "img"
+      ]
+    },
+    {
+      "name": "value",
+      "elements": [
+        "button",
+        "data",
+        "input",
+        "li",
+        "meter",
+        "option",
+        "progress"
+      ]
+    },
+    {
+      "name": "width",
+      "elements": [
+        "canvas",
+        "embed",
+        "iframe",
+        "img",
+        "input",
+        "object",
+        "picture",
+        "source",
+        "video"
+      ]
+    },
+    {
+      "name": "wrap",
+      "elements": [
+        "textarea"
+      ]
+    },
+    {
+      "name": "writingsuggestions",
+      "global": true
+    }
+  ]
+}
