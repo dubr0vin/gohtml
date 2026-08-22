@@ -36,6 +36,7 @@ jobs:
           branch=automation/update-html-spec
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch" || true
           git checkout -B "$branch"
           git add internal/spec/spec.json tags_gen.go attributes/attributes_gen.go
           git commit -m "Update HTML specification snapshot"

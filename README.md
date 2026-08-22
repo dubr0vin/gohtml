@@ -1,24 +1,7 @@
 # gohtml
 
-`gohtml` is a type-safe HTML builder for Go. It provides a method for every
-standard HTML element and catches attributes used on the wrong element at
-compile time.
-
-```go
-h.Img(a.Src("portrait.jpg"), a.Alt("Portrait")) // compiles
-h.Div(a.Src("portrait.jpg"))                    // does not compile
-```
-
-The API produces HTML directly and does not require templates, reflection, or a
-browser DOM.
-
-## Installation
-
-```sh
-go get github.com/dubr0vin/gohtml
-```
-
-Go 1.18 or newer is required.
+`gohtml` is a type-safe HTML builder for Go. It provides methods for standard
+HTML elements and produces HTML without templates, reflection, or a browser DOM.
 
 ## Quick start
 
@@ -61,6 +44,14 @@ Output:
 ```html
 <!doctype html><html lang="en"><head><title>Hello</title></head><body><main class="page" id="content"><h1>Hello, world!</h1><img src="portrait.jpg" alt="Portrait"></main></body></html>
 ```
+
+## Installation
+
+```sh
+go get github.com/dubr0vin/gohtml
+```
+
+Go 1.18 or newer is required.
 
 ## Elements
 
