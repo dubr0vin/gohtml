@@ -1,6 +1,6 @@
 {
   "source": "https://html.spec.whatwg.org/multipage/indices.html",
-  "last_updated": "21 August 2026",
+  "last_updated": "1 December 2026",
   "elements": [
     "a",
     "abbr",
@@ -342,6 +342,11 @@
         "script",
         "video"
       ]
+    },
+    {
+      "name": "customelementregistry",
+      "boolean": true,
+      "global": true
     },
     {
       "name": "data",
@@ -1422,6 +1427,13 @@
     {
       "name": "style",
       "global": true
+    },
+    {
+      "name": "switch",
+      "boolean": true,
+      "elements": [
+        "input"
+      ]
     },
     {
       "name": "tabindex",

@@ -1204,6 +1204,130 @@ func CrossOrigin(value string) CrossOriginAttribute {
 	return CrossOriginAttribute{Value: gohtml.AttributeValue{Name: "crossorigin", Value: value}}
 }
 
+// CustomelementregistryAttribute is the typed "customelementregistry" HTML attribute.
+type CustomelementregistryAttribute struct{ Value gohtml.AttributeValue }
+
+func (a CustomelementregistryAttribute) HTMLAttribute() gohtml.AttributeValue { return a.Value }
+
+func (CustomelementregistryAttribute) IsAAttribute()               {}
+func (CustomelementregistryAttribute) IsAbbrAttribute()            {}
+func (CustomelementregistryAttribute) IsAddressAttribute()         {}
+func (CustomelementregistryAttribute) IsAreaAttribute()            {}
+func (CustomelementregistryAttribute) IsArticleAttribute()         {}
+func (CustomelementregistryAttribute) IsAsideAttribute()           {}
+func (CustomelementregistryAttribute) IsAudioAttribute()           {}
+func (CustomelementregistryAttribute) IsBAttribute()               {}
+func (CustomelementregistryAttribute) IsBaseAttribute()            {}
+func (CustomelementregistryAttribute) IsBdiAttribute()             {}
+func (CustomelementregistryAttribute) IsBdoAttribute()             {}
+func (CustomelementregistryAttribute) IsBlockquoteAttribute()      {}
+func (CustomelementregistryAttribute) IsBodyAttribute()            {}
+func (CustomelementregistryAttribute) IsBrAttribute()              {}
+func (CustomelementregistryAttribute) IsButtonAttribute()          {}
+func (CustomelementregistryAttribute) IsCanvasAttribute()          {}
+func (CustomelementregistryAttribute) IsCaptionAttribute()         {}
+func (CustomelementregistryAttribute) IsCiteAttribute()            {}
+func (CustomelementregistryAttribute) IsCodeAttribute()            {}
+func (CustomelementregistryAttribute) IsColAttribute()             {}
+func (CustomelementregistryAttribute) IsColgroupAttribute()        {}
+func (CustomelementregistryAttribute) IsDataAttribute()            {}
+func (CustomelementregistryAttribute) IsDatalistAttribute()        {}
+func (CustomelementregistryAttribute) IsDdAttribute()              {}
+func (CustomelementregistryAttribute) IsDelAttribute()             {}
+func (CustomelementregistryAttribute) IsDetailsAttribute()         {}
+func (CustomelementregistryAttribute) IsDfnAttribute()             {}
+func (CustomelementregistryAttribute) IsDialogAttribute()          {}
+func (CustomelementregistryAttribute) IsDivAttribute()             {}
+func (CustomelementregistryAttribute) IsDlAttribute()              {}
+func (CustomelementregistryAttribute) IsDtAttribute()              {}
+func (CustomelementregistryAttribute) IsEmAttribute()              {}
+func (CustomelementregistryAttribute) IsEmbedAttribute()           {}
+func (CustomelementregistryAttribute) IsFieldsetAttribute()        {}
+func (CustomelementregistryAttribute) IsFigcaptionAttribute()      {}
+func (CustomelementregistryAttribute) IsFigureAttribute()          {}
+func (CustomelementregistryAttribute) IsFooterAttribute()          {}
+func (CustomelementregistryAttribute) IsFormAttribute()            {}
+func (CustomelementregistryAttribute) IsH1Attribute()              {}
+func (CustomelementregistryAttribute) IsH2Attribute()              {}
+func (CustomelementregistryAttribute) IsH3Attribute()              {}
+func (CustomelementregistryAttribute) IsH4Attribute()              {}
+func (CustomelementregistryAttribute) IsH5Attribute()              {}
+func (CustomelementregistryAttribute) IsH6Attribute()              {}
+func (CustomelementregistryAttribute) IsHeadAttribute()            {}
+func (CustomelementregistryAttribute) IsHeaderAttribute()          {}
+func (CustomelementregistryAttribute) IsHgroupAttribute()          {}
+func (CustomelementregistryAttribute) IsHrAttribute()              {}
+func (CustomelementregistryAttribute) IsHTMLAttribute()            {}
+func (CustomelementregistryAttribute) IsIAttribute()               {}
+func (CustomelementregistryAttribute) IsIframeAttribute()          {}
+func (CustomelementregistryAttribute) IsImgAttribute()             {}
+func (CustomelementregistryAttribute) IsInputAttribute()           {}
+func (CustomelementregistryAttribute) IsInsAttribute()             {}
+func (CustomelementregistryAttribute) IsKbdAttribute()             {}
+func (CustomelementregistryAttribute) IsLabelAttribute()           {}
+func (CustomelementregistryAttribute) IsLegendAttribute()          {}
+func (CustomelementregistryAttribute) IsLiAttribute()              {}
+func (CustomelementregistryAttribute) IsLinkAttribute()            {}
+func (CustomelementregistryAttribute) IsMainAttribute()            {}
+func (CustomelementregistryAttribute) IsMapAttribute()             {}
+func (CustomelementregistryAttribute) IsMarkAttribute()            {}
+func (CustomelementregistryAttribute) IsMenuAttribute()            {}
+func (CustomelementregistryAttribute) IsMetaAttribute()            {}
+func (CustomelementregistryAttribute) IsMeterAttribute()           {}
+func (CustomelementregistryAttribute) IsNavAttribute()             {}
+func (CustomelementregistryAttribute) IsNoscriptAttribute()        {}
+func (CustomelementregistryAttribute) IsObjectAttribute()          {}
+func (CustomelementregistryAttribute) IsOlAttribute()              {}
+func (CustomelementregistryAttribute) IsOptgroupAttribute()        {}
+func (CustomelementregistryAttribute) IsOptionAttribute()          {}
+func (CustomelementregistryAttribute) IsOutputAttribute()          {}
+func (CustomelementregistryAttribute) IsPAttribute()               {}
+func (CustomelementregistryAttribute) IsPictureAttribute()         {}
+func (CustomelementregistryAttribute) IsPreAttribute()             {}
+func (CustomelementregistryAttribute) IsProgressAttribute()        {}
+func (CustomelementregistryAttribute) IsQAttribute()               {}
+func (CustomelementregistryAttribute) IsRpAttribute()              {}
+func (CustomelementregistryAttribute) IsRtAttribute()              {}
+func (CustomelementregistryAttribute) IsRubyAttribute()            {}
+func (CustomelementregistryAttribute) IsSAttribute()               {}
+func (CustomelementregistryAttribute) IsSampAttribute()            {}
+func (CustomelementregistryAttribute) IsScriptAttribute()          {}
+func (CustomelementregistryAttribute) IsSearchAttribute()          {}
+func (CustomelementregistryAttribute) IsSectionAttribute()         {}
+func (CustomelementregistryAttribute) IsSelectAttribute()          {}
+func (CustomelementregistryAttribute) IsSelectedcontentAttribute() {}
+func (CustomelementregistryAttribute) IsSlotAttribute()            {}
+func (CustomelementregistryAttribute) IsSmallAttribute()           {}
+func (CustomelementregistryAttribute) IsSourceAttribute()          {}
+func (CustomelementregistryAttribute) IsSpanAttribute()            {}
+func (CustomelementregistryAttribute) IsStrongAttribute()          {}
+func (CustomelementregistryAttribute) IsStyleAttribute()           {}
+func (CustomelementregistryAttribute) IsSubAttribute()             {}
+func (CustomelementregistryAttribute) IsSummaryAttribute()         {}
+func (CustomelementregistryAttribute) IsSupAttribute()             {}
+func (CustomelementregistryAttribute) IsTableAttribute()           {}
+func (CustomelementregistryAttribute) IsTbodyAttribute()           {}
+func (CustomelementregistryAttribute) IsTdAttribute()              {}
+func (CustomelementregistryAttribute) IsTemplateAttribute()        {}
+func (CustomelementregistryAttribute) IsTextareaAttribute()        {}
+func (CustomelementregistryAttribute) IsTfootAttribute()           {}
+func (CustomelementregistryAttribute) IsThAttribute()              {}
+func (CustomelementregistryAttribute) IsTheadAttribute()           {}
+func (CustomelementregistryAttribute) IsTimeAttribute()            {}
+func (CustomelementregistryAttribute) IsTitleAttribute()           {}
+func (CustomelementregistryAttribute) IsTrAttribute()              {}
+func (CustomelementregistryAttribute) IsTrackAttribute()           {}
+func (CustomelementregistryAttribute) IsUAttribute()               {}
+func (CustomelementregistryAttribute) IsUlAttribute()              {}
+func (CustomelementregistryAttribute) IsVarAttribute()             {}
+func (CustomelementregistryAttribute) IsVideoAttribute()           {}
+func (CustomelementregistryAttribute) IsWbrAttribute()             {}
+
+// Customelementregistry creates the boolean "customelementregistry" attribute.
+func Customelementregistry() CustomelementregistryAttribute {
+	return CustomelementregistryAttribute{Value: gohtml.AttributeValue{Name: "customelementregistry", Boolean: true}}
+}
+
 // ObjectDataAttribute is the typed "data" HTML attribute.
 type ObjectDataAttribute struct{ Value gohtml.AttributeValue }
 
@@ -13886,6 +14010,18 @@ func (StyleAttribute) IsWbrAttribute()             {}
 // Style creates the "style" attribute.
 func Style(value string) StyleAttribute {
 	return StyleAttribute{Value: gohtml.AttributeValue{Name: "style", Value: value}}
+}
+
+// SwitchAttribute is the typed "switch" HTML attribute.
+type SwitchAttribute struct{ Value gohtml.AttributeValue }
+
+func (a SwitchAttribute) HTMLAttribute() gohtml.AttributeValue { return a.Value }
+
+func (SwitchAttribute) IsInputAttribute() {}
+
+// Switch creates the boolean "switch" attribute.
+func Switch() SwitchAttribute {
+	return SwitchAttribute{Value: gohtml.AttributeValue{Name: "switch", Boolean: true}}
 }
 
 // TabIndexAttribute is the typed "tabindex" HTML attribute.
